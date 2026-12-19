@@ -303,7 +303,7 @@ namespace Common.NautilusHelper
 #if QMM
                 ? Path.Combine(".", "QMods", this.AssetsFolder.Trim('/'), this.IconFileName)
 #else
-				? Path.Combine(".", "QMods", this.AssetsFolder.Trim('/'), this.IconFileName)
+				? Path.Combine(".", "BepInEx", "plugins", this.AssetsFolder.Trim('/'), this.IconFileName)
 #endif
 				: Path.Combine(this.AssetsFolder, this.IconFileName);
 
