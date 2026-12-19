@@ -301,9 +301,9 @@ namespace Common.NautilusHelper
 			// This is for backwards compatibility with mods that were using the "ModName/Assets" format
 			string path = this.AssetsFolder != modFolderLocation
 #if QMM
-				? IOUtilities.Combine(".", "QMods", this.AssetsFolder.Trim('/'), this.IconFileName)
+                ? Path.Combine(".", "QMods", this.AssetsFolder.Trim('/'), this.IconFileName)
 #else
-				? IOUtilities.Combine(".", "BepInEx", "plugins", this.AssetsFolder.Trim('/'), this.IconFileName)
+				? Path.Combine(".", "QMods", this.AssetsFolder.Trim('/'), this.IconFileName)
 #endif
 				: Path.Combine(this.AssetsFolder, this.IconFileName);
 
